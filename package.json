@@ -1,0 +1,29 @@
+{
+  "name": "tecnomarket",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Tienda web en React con carrito, formulario validado, Firebase (Auth, Firestore, Storage) y exportación a APK con Cordova. Examen Programación de Componentes - IPLACEX.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:cordova": "vite build && node scripts/copiar-a-cordova.mjs",
+    "apk:debug": "npm run build:cordova && cd cordova && npx cordova build android",
+    "apk:release": "npm run build:cordova && cd cordova && npx cordova build android --release --buildConfig=build.json"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "bootstrap": "^5.3.3",
+    "bootstrap-icons": "^1.11.3",
+    "firebase": "^10.14.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "simple-react-validator": "^1.6.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.3",
+    "vite": "^5.4.10"
+  }
+}

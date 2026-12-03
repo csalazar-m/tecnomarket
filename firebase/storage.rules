@@ -1,0 +1,27 @@
+rules_version = '2';
+
+// Reglas de seguridad de Cloud Storage
+// Copiar en: Consola Firebase > Storage > Reglas
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    // Comprobantes de pago: imagen o PDF de máximo 2 MB
+    match /comprobantes/{uid}/{archivo} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow write: if request.auth != null
+                   && request.auth.uid == uid
+                   && request.resource.size < 2 * 1024 * 1024
+                   && (request.resource.contentType.matches('image/.*')
+                       || request.resource.contentType == 'application/pdf');
+    }
+
+    // Fotos de perfil: solo imágenes de máximo 2 MB
+    match /avatars/{uid}/{archivo} {
+      allow read: if true;
+      allow write: if request.auth != null
+                   && request.auth.uid == uid
+                   && request.resource.size < 2 * 1024 * 1024
+                   && request.resource.contentType.matches('image/.*');
+    }
+  }
+}

@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.DS_Store
+
+# Cordova
+cordova/node_modules/
+cordova/platforms/
+cordova/plugins/
+cordova/www/*
+!cordova/www/.gitkeep
+cordova/build.json
+
+# Nunca subir el keystore de firma
+*.keystore
+*.jks

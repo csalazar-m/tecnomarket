@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "nombre": "Notebook Pro 14",
+    "categoria": "Computadores",
+    "precio": 749990,
+    "descripcion": "Notebook 14\" con procesador de 8 núcleos, 16 GB RAM y SSD de 512 GB.",
+    "stock": 8,
+    "imagen": "img/producto-1.svg"
+  },
+  {
+    "id": 2,
+    "nombre": "Smartphone X12",
+    "categoria": "Celulares",
+    "precio": 399990,
+    "descripcion": "Pantalla AMOLED de 6,5\", 128 GB de almacenamiento y cámara de 50 MP.",
+    "stock": 15,
+    "imagen": "img/producto-2.svg"
+  },
+  {
+    "id": 3,
+    "nombre": "Audífonos Bluetooth",
+    "categoria": "Audio",
+    "precio": 49990,
+    "descripcion": "Cancelación activa de ruido y 30 horas de batería.",
+    "stock": 30,
+    "imagen": "img/producto-3.svg"
+  },
+  {
+    "id": 4,
+    "nombre": "Teclado Mecánico RGB",
+    "categoria": "Accesorios",
+    "precio": 59990,
+    "descripcion": "Switches rojos, iluminación RGB y formato TKL.",
+    "stock": 20,
+    "imagen": "img/producto-4.svg"
+  },
+  {
+    "id": 5,
+    "nombre": "Mouse Inalámbrico",
+    "categoria": "Accesorios",
+    "precio": 19990,
+    "descripcion": "Sensor de 4000 DPI, silencioso y con batería recargable.",
+    "stock": 40,
+    "imagen": "img/producto-5.svg"
+  },
+  {
+    "id": 6,
+    "nombre": "Monitor 27\" QHD",
+    "categoria": "Computadores",
+    "precio": 229990,
+    "descripcion": "Panel IPS 2560x1440 a 144 Hz con soporte ajustable.",
+    "stock": 6,
+    "imagen": "img/producto-6.svg"
+  },
+  {
+    "id": 7,
+    "nombre": "Parlante Portátil",
+    "categoria": "Audio",
+    "precio": 34990,
+    "descripcion": "Resistente al agua IPX7 y 12 horas de reproducción.",
+    "stock": 25,
+    "imagen": "img/producto-7.svg"
+  },
+  {
+    "id": 8,
+    "nombre": "Smartwatch Fit",
+    "categoria": "Celulares",
+    "precio": 89990,
+    "descripcion": "Monitor de ritmo cardíaco, GPS y notificaciones.",
+    "stock": 12,
+    "imagen": "img/producto-8.svg"
+  }
+]

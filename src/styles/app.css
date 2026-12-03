@@ -1,0 +1,59 @@
+/* Estilos propios que complementan a Bootstrap */
+
+:root {
+  --tm-primario: #0d6efd;
+}
+
+body {
+  background-color: #f5f7fb;
+  /* Respeta la zona segura (notch) en Android/iOS */
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--tm-primario), #6610f2);
+}
+
+.tarjeta-producto {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tarjeta-producto:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.12) !important;
+}
+
+.tarjeta-producto .card-img-top {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.carrito-lateral {
+  position: sticky;
+  top: 80px;
+}
+
+.aviso-flotante {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  z-index: 1080;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.avatar-icono {
+  font-size: 120px;
+  line-height: 1;
+}
+
+@media (max-width: 991.98px) {
+  .carrito-lateral {
+    position: static;
+  }
+}

@@ -1,0 +1,14 @@
+# Configuración de despliegue en Netlify
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# La app usa HashRouter, pero dejamos el fallback a index.html por si se
+# accede directamente a una ruta.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

@@ -1,0 +1,21 @@
+{
+  "name": "cl.iplacex.tecnomarket",
+  "displayName": "TecnoMarket",
+  "version": "1.0.0",
+  "description": "Contenedor Cordova de la app React TecnoMarket",
+  "private": true,
+  "scripts": {
+    "requisitos": "cordova requirements android",
+    "android:debug": "cordova build android",
+    "android:release": "cordova build android --release --buildConfig=build.json",
+    "android:run": "cordova run android"
+  },
+  "devDependencies": {
+    "cordova": "^12.0.0",
+    "cordova-android": "^13.0.0"
+  },
+  "cordova": {
+    "platforms": ["android"],
+    "plugins": {}
+  }
+}

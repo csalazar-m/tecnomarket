@@ -1,0 +1,12 @@
+{
+  "android": {
+    "release": {
+      "keystore": "../tecnomarket.keystore",
+      "storePassword": "CLAVE_DEL_KEYSTORE",
+      "alias": "tecnomarket",
+      "password": "CLAVE_DEL_ALIAS",
+      "keystoreType": "",
+      "packageType": "apk"
+    }
+  }
+}
