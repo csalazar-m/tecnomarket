@@ -6,12 +6,12 @@ Tienda web de tecnología desarrollada con **React**, **Firebase** y **Bootstrap
 
 | Recurso | Enlace |
 |---|---|
-| Repositorio GitHub | `https://github.com/USUARIO/tecnomarket` *(reemplazar)* |
-| Sitio publicado en Netlify | `https://tecnomarket-grupo.netlify.app` *(reemplazar)* |
+| Repositorio GitHub | `https://github.com/csalazar-m/tecnomarket` |
+| Sitio publicado en Netlify | `https://tecnomarket-csalazar.netlify.app`  |
 | Informe de respaldo (reemplaza al video) | `Informe_TecnoMarket.pdf` (entregado en la plataforma) |
 | APK firmado | `cordova/platforms/android/app/build/outputs/apk/release/app-release.apk` |
 
-**Integrantes:** Nombre 1 · Nombre 2 · Nombre 3 *(completar)*
+
 
 ---
 
@@ -269,8 +269,8 @@ Instalar en el celular (con depuración USB activa): `adb install -r app-release
 | 5 | Ir a `/pedido` sin sesión | Redirige a `/login` |
 | 6 | Enviar el formulario vacío | Muestra todos los mensajes de error en español |
 | 7 | Adjuntar un archivo de más de 2 MB | Muestra error y no permite enviar |
-| 8 | Enviar pedido válido | Se crea el documento en Firestore, se sube el comprobante y se vacía el carrito |
-| 9 | Cambiar foto en Perfil | Se sube a Storage y se muestra |
+| 8 | Enviar pedido válido sin comprobante | Se crea el documento en Firestore y se vacía el carrito |
+| 9 | Cambiar foto en Perfil | No probado: Firebase Storage requiere plan de pago y no se activó (el código está implementado) |
 | 10 | Instalar el APK en Android | La app abre, permite iniciar sesión y hacer un pedido |
 
 ---
